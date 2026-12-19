@@ -1,5 +1,7 @@
 # GD-JARVIS
 
+[![Live demo](https://img.shields.io/badge/Live%20Demo-Open-8257E5?style=for-the-badge)](https://gd-jarvis.vercel.app/) [![Developer portfolio](https://img.shields.io/badge/Developer-Portfolio-181717?style=for-the-badge)](https://gd-portfolio-ochre.vercel.app/)
+
 A personal browser assistant with a responsive workspace, text and voice commands, arithmetic, local notes and web shortcuts.
 
 ## Getting started
@@ -20,3 +22,9 @@ Vanilla HTML, CSS and JavaScript, Web Speech API and localStorage. Notes stay in
 
 ## Author
 Gautam Dharviya
+
+---
+
+## Developer links
+
+[GitHub profile](https://github.com/gautam20GD) · [Portfolio and case studies](https://gd-portfolio-ochre.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/gautam-dharviya-185761292)
